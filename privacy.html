@@ -22,6 +22,7 @@
   <ul>
     <li><strong>Pre-Close Checklist for Jira:</strong> Processes checklist task text, completion flags, project templates, Jira issue/project keys, and Atlassian Marketplace license status stored in Atlassian Forge Key-Value Storage (<code>storage:app</code>).</li>
     <li><strong>Stale Page Cleaner for Confluence:</strong> Reads Confluence space and page metadata (titles, page IDs, and last-updated timestamps) on demand to identify inactive pages and archives selected pages via Atlassian's official Confluence REST APIs. No page content or metadata is stored outside Confluence.</li>
+    <li><strong>Time in Status for Jira:</strong> Reads Jira issue creation timestamps and status changelogs on demand via Atlassian's official Jira REST APIs to calculate status durations. No issue data or metrics are stored outside Jira.</li>
   </ul>
   <h2>2. Data Storage, Security &amp; Deletion</h2>
   <p>Where app storage is used, data resides inside encrypted Atlassian Forge Storage governed by Atlassian Cloud security policies and is automatically purged upon app uninstallation. Cosainct Inc. never sells, logs, or shares customer data with third parties.</p>
