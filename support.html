@@ -3,17 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Support — Pre-Close Checklist for Jira | Cosainct Inc.</title>
+  <title>Support & Documentation — Cosainct Inc.</title>
   <style>
     body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: #172B4D; max-width: 780px; margin: 40px auto; padding: 0 20px; }
-    h1, h2 { color: #091E42; }
+    h1, h2, h3 { color: #091E42; }
     h1 { border-bottom: 1px solid #DFE1E6; padding-bottom: 12px; }
     .card { background: #F4F5F7; padding: 18px; border-radius: 6px; margin: 18px 0; }
+    hr { border: none; border-top: 1px solid #DFE1E6; margin: 32px 0; }
   </style>
 </head>
 <body>
-  <h1>Support &amp; Quick Start Guide</h1>
-  <p>Support for <strong>Pre-Close Checklist for Jira</strong> by <strong>Cosainct Inc.</strong></p>
+  <h1>Support &amp; Quick Start Guides</h1>
+  <p>Documentation and customer support for Atlassian Cloud apps developed by <strong>Cosainct Inc.</strong></p>
+
   <div class="card">
     <h2 style="margin-top: 0;">Contact Support</h2>
     <ul>
@@ -22,11 +24,21 @@
       <li><strong>Response SLA:</strong> Within 1 business day</li>
     </ul>
   </div>
-  <h2>Quick Start</h2>
+
+  <h2 id="jira-checklist">1. Pre-Close Checklist &amp; Definition of Done for Jira</h2>
   <ol>
     <li>Open any Jira ticket and click <strong>Pre-Close Checklist</strong> in the issue action bar.</li>
     <li>Add items (marking mandatory steps as <strong>Required</strong>) or load a template. Admins can manage reusable templates under <strong>Project / Space Settings &rarr; Pre-Close Checklist Templates</strong>.</li>
     <li>To block incomplete tickets from closing, edit your project workflow, select the transition into <em>Done / Completed</em>, click <strong>Add Rule / Validator</strong>, and choose <strong>Pre-Close Checklist Gatekeeper</strong>.</li>
+  </ol>
+
+  <hr />
+
+  <h2 id="confluence-cleaner">2. Stale Page Cleaner &amp; Bulk Archiver for Confluence</h2>
+  <ol>
+    <li>Open any Confluence space and select <strong>Stale Page Cleaner</strong> under <strong>Space apps</strong> in the left sidebar.</li>
+    <li>Choose an inactivity threshold (<strong>90+ days</strong>, <strong>180+ days</strong>, or <strong>365+ days</strong>) to scan current pages in the space.</li>
+    <li>Select outdated pages using the checkboxes and click <strong>Archive Selected</strong> to move them to your space's archived pages in one click.</li>
   </ol>
 </body>
 </html>
