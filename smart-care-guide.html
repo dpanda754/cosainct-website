@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Care &amp; Warranty Hub — Setup Guide &amp; FAQ | Cosainct Inc.</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #008060;
+      --border: #e2e8f0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    header {
+      margin-bottom: 36px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      background: #e6f4f1;
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    h2 { margin-top: 32px; font-size: 22px; }
+    .step-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+    .step-card h3 { margin-top: 0; color: var(--accent); }
+    .screenshot {
+      width: 100%;
+      height: auto;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-top: 16px;
+      display: block;
+    }
+    details {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin-bottom: 12px;
+    }
+    summary {
+      font-weight: 600;
+      cursor: pointer;
+    }
+    details p {
+      margin: 12px 0 0;
+      color: var(--muted);
+    }
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 14px;
+      color: var(--muted);
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <a href="index.html">&larr; Back to Cosainct Inc.</a><br /><br />
+    <span class="badge">Shopify App Documentation</span>
+    <h1>Smart Care &amp; Warranty Hub — Setup Guide &amp; FAQ</h1>
+    <p style="color: var(--muted); margin: 0;">
+      Follow these 3 quick steps to configure care rules, add the product page care block, and enable post-purchase warranty registration.
+    </p>
+  </header>
+
+  <h2>Quick 3-Step Setup</h2>
+
+  <div class="step-card">
+    <h3>Step 1: Create Your Care &amp; Warranty Rules</h3>
+    <p>
+      Open <strong>Smart Care &amp; Warranty Hub</strong> in your Shopify Admin, go to <strong>Care rules</strong>, and click <strong>Create rule</strong>. Enter your care instructions and warranty duration, then assign the rule to specific products or collections.
+    </p>
+    <img src="images/step-1-care-rules.png" alt="Creating a care and warranty rule in Shopify Admin" class="screenshot" />
+  </div>
+
+  <div class="step-card">
+    <h3>Step 2: Add the Smart Care Block to Your Product Page</h3>
+    <p>
+      In your Shopify Admin, go to <strong>Online Store &rarr; Themes &rarr; Customize</strong>. Open your <strong>Default product</strong> template, click <strong>Add block</strong> under Product information, select <strong>Smart Care &amp; Warranty</strong>, and click <strong>Save</strong>.
+    </p>
+    <img src="images/step-2-theme-block.png" alt="Adding the Smart Care & Warranty block in the Shopify Theme Editor" class="screenshot" />
+  </div>
+
+  <div class="step-card">
+    <h3>Step 3: Enable the Thank You &amp; Order Status Warranty Widget</h3>
+    <p>
+      In your Shopify Admin, go to <strong>Settings &rarr; Checkout &rarr; Customize</strong>. Switch to the <strong>Thank you</strong> (and <strong>Order status</strong>) page view, add the <strong>Smart Care &amp; Warranty Registration</strong> app block, and click <strong>Save</strong> so customers can register warranties immediately after checkout.
+    </p>
+    <img src="images/step-3-checkout-widget.png" alt="Adding the warranty registration block to the Thank You page" class="screenshot" />
+  </div>
+
+  <h2>Frequently Asked Questions</h2>
+
+  <details open>
+    <summary>Will this app slow down my storefront or modify my theme code?</summary>
+    <p>No. Smart Care &amp; Warranty Hub uses official Shopify Theme App Extensions and Checkout UI Extensions. It never edits your Liquid theme files and leaves zero leftover code if uninstalled.</p>
+  </details>
+
+  <details>
+    <summary>Where can I view customer warranty registrations?</summary>
+    <p>Open <strong>Smart Care &amp; Warranty Hub &rarr; Warranty registrations</strong> in your Shopify Admin to view customer submissions, order numbers, purchase dates, and warranty status in real time.</p>
+  </details>
+
+  <details>
+    <summary>How does the Free vs. Pro plan work?</summary>
+    <p>The Free plan lets you publish up to 3 active care and warranty rules at no cost. Upgrading to Pro unlocks unlimited product rules, full warranty registration tracking, and priority support.</p>
+  </details>
+
+  <details>
+    <summary>How do I get help if a block doesn't appear on my theme?</summary>
+    <p>Email our team anytime at <a href="mailto:support@cosainct.com">support@cosainct.com</a> with your <code>.myshopify.com</code> domain and we will help you place the block within one business day.</p>
+  </details>
+
+  <footer>
+    &copy; 2027 Cosainct Inc. All rights reserved. &middot;
+    <a href="support.html">Support</a> &middot;
+    <a href="privacy.html">Privacy Policy</a> &middot;
+    <a href="terms.html">Terms of Use</a>
+  </footer>
+</div>
+</body>
+</html>
